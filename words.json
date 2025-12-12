@@ -1,0 +1,11 @@
+{
+    "words": [
+      { "word": "VANCOUVER", "hint": "A major coastal city in British Columbia" },
+      { "word": "JAVASCRIPT", "hint": "A programming language used in the browser" },
+      { "word": "HANGMAN", "hint": "A classic word guessing game" },
+      { "word": "COMPUTER", "hint": "A machine that runs programs" },
+      { "word": "KEYBOARD", "hint": "You type with it" },
+      { "word": "DATABASE", "hint": "Stores organized data" }
+    ]
+  }
+  

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Hangman</title>
+	<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+	<main class="app">
+		<header class="header">
+			<h1>Hangman</h1>
+			<p class="subtitle">Guess the word before you run out of tries.</p>
+		</header>
+
+		<section class="grid">
+			<div class="panel">
+				<canvas id="hangmanCanvas" width="420" height="360"></canvas>
+				<div class="meta">
+					<div><strong>Wrong:</strong> <span id="wrongCount">0</span> / 6</div>
+				</div>
+			</div>
+
+			<div class="panel">
+				<div class="hint fade">
+					<strong>Hint:</strong> <span id="hintText">Loading...</span>
+				</div>
+
+				<div class="word fade" id="wordBox"></div>
+
+				<form class="controls" id="guessForm" autocomplete="off">
+					<label for="letterInput">Enter a letter:</label>
+					<div class="row">
+						<input id="letterInput" maxlength="1" placeholder="A">
+						<button id="guessBtn" type="submit">Guess</button>
+						<button id="playAgainBtn" type="button" class="secondary" disabled>Play Again</button>
+					</div>
+				</form>
+
+				<div class="letters fade" id="lettersArea"></div>
+				<div class="result fade" id="resultBox" aria-live="polite"></div>
+			</div>
+		</section>
+	</main>
+
+	<script src="./app.js"></script>
+</body>
+</html>
